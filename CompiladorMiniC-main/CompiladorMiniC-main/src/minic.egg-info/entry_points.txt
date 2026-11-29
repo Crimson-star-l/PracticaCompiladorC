@@ -1,0 +1,2 @@
+[console_scripts]
+minic = minic.main:main
